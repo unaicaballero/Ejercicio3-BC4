@@ -1,0 +1,1 @@
+En este ejercicio tengo que mostrar todos los empleados que hay dentro de la tabla creada en el ejercicio 2, para ello tengo que poner la consulta que me muestra todos los empleados y con un while almacenar las variables y mostrarlas por pantalla hasta que ya no quede ninguna en la tabla.
